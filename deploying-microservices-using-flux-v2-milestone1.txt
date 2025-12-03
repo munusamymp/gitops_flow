@@ -1,0 +1,5 @@
+Client Version: v1.32.2
+Kustomize Version: v5.5.0
+kind v0.30.0 go1.24.6 darwin/arm64
+kind
+flux version 2.7.5
